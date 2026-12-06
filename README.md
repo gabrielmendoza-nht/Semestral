@@ -302,28 +302,29 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **E1 · Generar QR por nivel (sesión operativa)**
 
-![E1 QR activo Modo operador]<img width="882" height="613" alt="QR activo Modo operador" src="https://github.com/user-attachments/assets/4abfa5c9-b2b3-45e2-8fc8-cf6f39529ad7" />
+<img width="882" height="613" alt="QR activo Modo operador" src="https://github.com/user-attachments/assets/4abfa5c9-b2b3-45e2-8fc8-cf6f39529ad7" />
 
 
 
-**E2 · Abrir el enlace sin sesión**
+**E2 · Abrir el enlace sin sesión Ingresando al qr pide iniciar sesion**
 
-![E2 Ingresando al qr pide iniciar sesion]<img width="675" height="652" alt="Ingresando al qr pide iniciar sesion" src="https://github.com/user-attachments/assets/96c56d10-e1b7-436c-ae33-1286bc303ea6" />
+<img width="675" height="652" alt="Ingresando al qr pide iniciar sesion" src="https://github.com/user-attachments/assets/96c56d10-e1b7-436c-ae33-1286bc303ea6" />
 
 
 
 **E3 · Jugar el set desde el QR**
 
-![E3 Realizo la prueba del qr]<img width="655" height="639" alt="Realizo la prueba del qr" src="https://github.com/user-attachments/assets/f990395d-fb41-4c55-b24a-5949f9b753e3" />
+<img width="655" height="639" alt="Realizo la prueba del qr" src="https://github.com/user-attachments/assets/f990395d-fb41-4c55-b24a-5949f9b753e3" />
 
 
 
-**E4 · Desactivar el QR y reabrir el enlace**
+**E4 · Desactivo el QR y reabrir el enlace**
 
-![E4 desactivo el qr]<img width="594" height="573" alt="desactivo el qr" src="https://github.com/user-attachments/assets/59e3df45-354f-4e88-88b6-e69738ab1cb7" />
+<img width="594" height="573" alt="desactivo el qr" src="https://github.com/user-attachments/assets/59e3df45-354f-4e88-88b6-e69738ab1cb7" />
 
+**E4 · Desactivo el qr y muestra en la pagina qr no valido**
 
-![E4 Desactivo el qr y muestra en la pagina qr no valido]<img width="1026" height="516" alt="Desactivo el qr y muestra en la pagina qr no valido " src="https://github.com/user-attachments/assets/d0b6d89f-155b-4767-bab9-39e844ed9a0c" />
+<img width="1026" height="516" alt="Desactivo el qr y muestra en la pagina qr no valido " src="https://github.com/user-attachments/assets/d0b6d89f-155b-4767-bab9-39e844ed9a0c" />
 
 
 
