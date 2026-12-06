@@ -106,17 +106,16 @@ Leyenda: ✅ evidencia completa · ⚠️ evidencia parcial (ver nota)
 
 **A3 · Contraseña incorrecta**
 
-##A3 contraseña incorrecta
 <img width="309" height="406" alt="contraseña incorrecta" src="https://github.com/user-attachments/assets/e121f2d6-a873-4577-a8b7-3c0110a51782" />
 
 
 
 **A5 · Crear un usuario operativo**
 
-agregar usuario operador<img width="669" height="646" alt="agregar usuario operador" src="https://github.com/user-attachments/assets/c0b8935c-3d14-4867-9937-22a02db6843d" />
+<img width="669" height="646" alt="agregar usuario operador" src="https://github.com/user-attachments/assets/c0b8935c-3d14-4867-9937-22a02db6843d" />
 
-
-A5 operador agregado exitoso<img width="659" height="459" alt="operador agregado exitoso" src="https://github.com/user-attachments/assets/8dfad884-5dc2-4522-aead-303e1495548a" />
+**operador agregado exitoso**
+<img width="659" height="459" alt="operador agregado exitoso" src="https://github.com/user-attachments/assets/8dfad884-5dc2-4522-aead-303e1495548a" />
 
 
 
