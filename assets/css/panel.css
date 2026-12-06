@@ -1,0 +1,21 @@
+/* Panel de inicio de administradores y operativos */
+.panel-resumen { display: flex; flex-wrap: wrap; gap: 12px; margin: 14px 0 22px; }
+.panel-dato {
+    min-width: 110px; padding: 12px 18px; text-align: center;
+    background: #fff; border: 1px solid #ecdff4; border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(109, 58, 124, .08);
+}
+.panel-dato strong { display: block; font-size: 1.6rem; color: var(--ciruela-osc); }
+.panel-dato span { font-size: .85rem; color: #8a7a95; }
+
+.panel-accesos { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.panel-acceso {
+    display: flex; flex-direction: column; gap: 4px; padding: 16px;
+    background: #fff; border: 1px solid #ecdff4; border-radius: 16px;
+    text-decoration: none; color: var(--texto);
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+.panel-acceso:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(109, 58, 124, .15); }
+.panel-icono { font-size: 1.8rem; }
+.panel-acceso strong { color: var(--ciruela-osc); }
+.panel-acceso small { color: #8a7a95; }

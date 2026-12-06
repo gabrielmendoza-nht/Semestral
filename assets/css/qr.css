@@ -1,0 +1,35 @@
+/* Estilos del módulo de Códigos QR (admin y pantalla pública del QR) */
+.panel-qr-crear { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin: 14px 0; }
+.panel-qr-crear > div { flex: 1 1 280px; }
+.panel-qr-crear .boton { margin-top: 0; }
+.panel-qr-base { margin: 10px 0 22px; }
+
+.rejilla-qr { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin-top: 10px; }
+.qr-tarjeta {
+    background: #fff; border: 1px solid #ecdff4; border-radius: 16px; padding: 18px;
+    text-align: center; box-shadow: 0 6px 18px rgba(109, 58, 124, .10);
+}
+.qr-tarjeta h3 { margin: 10px 0 4px; font-size: 1.05rem; color: var(--ciruela-osc); }
+.qr-imagen { display: flex; justify-content: center; margin: 8px 0; }
+.qr-imagen canvas { width: 200px; height: 200px; border-radius: 10px; border: 1px solid #ecdff4; }
+.qr-url { font-size: .72rem; color: #8a7a95; word-break: break-all; margin: 6px 0 10px; }
+.qr-acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.qr-inactivo { opacity: .55; }
+.qr-nuevo { outline: 3px solid var(--dorado); box-shadow: 0 0 0 6px rgba(233, 185, 73, .25); }
+
+/* Pantalla pública al escanear (qr.php) */
+.qr-resumen {
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    background: #fbf5ff; border: 1px dashed var(--lila); border-radius: 14px;
+    padding: 14px; margin: 14px 0;
+}
+
+/* Imprimir solo el QR elegido */
+@media print {
+    body.imprimir-qr .barra, body.imprimir-qr .encabezado-pagina, body.imprimir-qr .nota,
+    body.imprimir-qr .panel-qr-crear, body.imprimir-qr .panel-qr-base, body.imprimir-qr .alerta,
+    body.imprimir-qr .qr-acciones, body.imprimir-qr .qr-tarjeta:not(.qr-actual) { display: none !important; }
+    body.imprimir-qr .qr-tarjeta.qr-actual { box-shadow: none; border: none; outline: none; margin: 0 auto; }
+    body.imprimir-qr .qr-actual .nota { display: block !important; }
+    body.imprimir-qr .qr-imagen canvas { width: 320px; height: 320px; }
+}
