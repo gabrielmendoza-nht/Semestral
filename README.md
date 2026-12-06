@@ -4,7 +4,6 @@
   <tr>
     <td align="center" width="150">
       <img width="120" height="120" alt="utplogo" src="https://github.com/user-attachments/assets/a968e47c-12ab-4109-b141-0c64c0b365a8" />
-/>
     </td>
     <td align="center">
       <h3>UNIVERSIDAD TECNOLÓGICA DE PANAMÁ</h3>
