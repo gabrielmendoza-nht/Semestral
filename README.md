@@ -23,10 +23,10 @@
       Dylan Pitti<br/>
       Vasti Niel<br/>
       Samuel Orocu<br/><br/>
-      <b>Correo de contacto:</b> gabriel.mendoza5@utp.ac.pa<br/>
-      <b>Curso:</b> Desarrollo de Software VII<br/>
-      <b>Profesor(a):</b> (escribe aquí el nombre)<br/>
-      <b>Fecha:</b> (escribe aquí la fecha de entrega)
+      <b><br/>
+      <b>Curso:</b> Desarrollo de Software <br/>
+      <b>Profesor(a):</b> Irina Fong <br/>
+      <b>Fecha:</b> 6/12/2026
     </td>
   </tr>
 </table>
