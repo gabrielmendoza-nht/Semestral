@@ -114,7 +114,6 @@ Para que los **códigos QR** se puedan escanear, en la pantalla *Códigos QR* ca
 
 <img width="669" height="646" alt="agregar usuario operador" src="https://github.com/user-attachments/assets/c0b8935c-3d14-4867-9937-22a02db6843d" />
 
-**A5 · operador agregado exitoso**
 <img width="659" height="459" alt="operador agregado exitoso" src="https://github.com/user-attachments/assets/8dfad884-5dc2-4522-aead-303e1495548a" />
 
 
@@ -400,7 +399,8 @@ img width="478" height="535" alt="nombre de usuario no permitido" src="https://g
 
 Al abrir `http://localhost/trivias/trivias/` la página cargaba solo el HTML.
 
-![Página sin estilos](docs/capturas/problema-sin-estilos.png)
+<img width="1358" height="674" alt="image" src="https://github.com/user-attachments/assets/9e6ad94c-14f3-444a-89b7-9c275e8cddb7" />
+
 
 **Causa:** el proyecto quedó en `www\trivias\trivias\` (carpeta duplicada), pero `BASE_URL` apunta a `/trivias/`, y el navegador buscaba el CSS y las imágenes en una ruta inexistente (404).
 
