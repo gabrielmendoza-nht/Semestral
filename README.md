@@ -6,7 +6,7 @@ Aplicación web de trivias desarrollada en **PHP 8.3** y **MySQL 8.4**, con patr
 - - **Backup de la base de datos:** `sql/trivias_db.sql` 
 - **Video explicativo:** _(pega aquí la URL)_
 
-![Página de inicio]<img width="1363" height="678" alt="inicio de la pagina" src="https://github.com/user-attachments/assets/1575a86c-f8e4-4c4d-886f-fbf0957748a5" />
+Página de inicio<img width="1363" height="678" alt="inicio de la pagina" src="https://github.com/user-attachments/assets/1575a86c-f8e4-4c4d-886f-fbf0957748a5" />
 
 
 ---
