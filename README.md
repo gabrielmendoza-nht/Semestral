@@ -119,23 +119,23 @@ Leyenda: ✅ evidencia completa · ⚠️ evidencia parcial (ver nota)
 
 
 
-**A6 · Repetir cédula o correo**
-** · Creacion de usario con cedula ya ingresada**
+**A6 ·  Creacion de usario con cedula ya ingresada**
+
 
 <img width="1286" height="534" alt="creacion de usario con cedula ya ingresada" src="https://github.com/user-attachments/assets/5d22e70a-2ee0-4863-bcfe-606bcfce4760" />
 
 Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453" alt="creacion de usuario repitiendo cedula que ya existe" src="https://github.com/user-attachments/assets/7c49e850-4f2a-4c4b-bc2d-d81ffd964e76" />
 
 
-**A7 · Nombre con números (`Remi123`)**
+**A7 · Nombre con números no se permite(`Remi123`)**
 
-![A7 nombre de usuario no permitido]<img width="478" height="535" alt="nombre de usuario no permitido" src="https://github.com/user-attachments/assets/a6afbd2e-9f67-4ec4-82ab-82501f8da871" />
+img width="478" height="535" alt="nombre de usuario no permitido" src="https://github.com/user-attachments/assets/a6afbd2e-9f67-4ec4-82ab-82501f8da871" />
 
 
 
-**A8 · Editar un usuario**
+**A8 · Editar un usuario no permite modificar la cédula**
 
-![A8 no se puede modificar cedula]<img width="650" height="414" alt="no se puede modificar cedula" src="https://github.com/user-attachments/assets/b4140f8a-c164-4153-a324-9f66ef91dfde" />
+<img width="650" height="414" alt="no se puede modificar cedula" src="https://github.com/user-attachments/assets/b4140f8a-c164-4153-a324-9f66ef91dfde" />
 
 
 
@@ -144,7 +144,7 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **A9 · Contraseña solo con números**
 
-![A9 contraseña con solo numero]<img width="407" height="436" alt="contraseña con solo numero" src="https://github.com/user-attachments/assets/cc38b533-550b-486f-ac44-478ca10f7f46" />
+<img width="407" height="436" alt="contraseña con solo numero" src="https://github.com/user-attachments/assets/cc38b533-550b-486f-ac44-478ca10f7f46" />
 
 
 
@@ -163,22 +163,23 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **B1 · Temas creados y visibles**
 
-![B1 temas agregados a la pagina]<img width="650" height="627" alt="temas agregados a la pagina" src="https://github.com/user-attachments/assets/bfb394cd-016a-47a6-869b-660006447563" />
+<img width="650" height="627" alt="temas agregados a la pagina" src="https://github.com/user-attachments/assets/bfb394cd-016a-47a6-869b-660006447563" />
 
 
 
-**B2 · Preguntas de opción múltiple y verdadero/falso**
+**B2 · Preguntas de opción múltiple y verdadero/falso listado de preguntas**
 
-![B2 listado de preguntas]<img width="643" height="410" alt="preguntas verdadero falso" src="https://github.com/user-attachments/assets/50426508-b507-4201-a239-bcf7c29664dc" />
+<img width="643" height="410" alt="preguntas verdadero falso" src="https://github.com/user-attachments/assets/50426508-b507-4201-a239-bcf7c29664dc" />
 
 
 
-**B3 · Premios con imagen y puntos por nivel**
+**B3 · Premios con imagen y puntos por nivel (listado de premios)**
 
-![B3 listado de premios]<img width="666" height="634" alt="listado de premios" src="https://github.com/user-attachments/assets/52f06409-99ca-4305-8b7c-f3bf0004001d" />
+<img width="666" height="634" alt="listado de premios" src="https://github.com/user-attachments/assets/52f06409-99ca-4305-8b7c-f3bf0004001d" />
 
 
 **B4 · Imágenes de resultado por rango de aciertos**
+
 <img width="637" height="576" alt="ranking listado de los mejores" src="https://github.com/user-attachments/assets/44e04dac-9254-4fbb-a84b-df8730c8629c" />
 
 
@@ -186,13 +187,13 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **B5 · Subir un archivo no permitido (`.exe`)**
 
-![B5 intento de agregar una ejecutable pero no deja]<img width="289" height="524" alt="intento de agregar una ejecutable pero no deja" src="https://github.com/user-attachments/assets/ccb9e18e-deb4-4914-aaab-41b643252e5b" />
+<img width="289" height="524" alt="intento de agregar una ejecutable pero no deja" src="https://github.com/user-attachments/assets/ccb9e18e-deb4-4914-aaab-41b643252e5b" />
 
 
 
 **B6 · Eliminar una pregunta**
 
-![B6 eliminacion de pregunta]<img width="624" height="295" alt="eliminacion de pregunta" src="https://github.com/user-attachments/assets/b4a0c06a-438a-424b-b27d-25e048363c91" />
+<img width="624" height="295" alt="eliminacion de pregunta" src="https://github.com/user-attachments/assets/b4a0c06a-438a-424b-b27d-25e048363c91" />
 
 
 
@@ -212,34 +213,34 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **C1 · Jugador nuevo**
 
-![C1 jugador nuevo novato]<img width="622" height="567" alt="jugador nuevo novato" src="https://github.com/user-attachments/assets/91d64176-cf43-4b24-8578-826a433c1e73" />
+<img width="622" height="567" alt="jugador nuevo novato" src="https://github.com/user-attachments/assets/91d64176-cf43-4b24-8578-826a433c1e73" />
 
 
 **C2 · Aprobar Novato con 5/5**
 
-![C2 Resolver quiz 5 de 5]<img width="629" height="633" alt="Resolver quiz 5 de 5" src="https://github.com/user-attachments/assets/3c059ab0-b751-40d0-b500-68f3f44db283" />
+<img width="629" height="633" alt="Resolver quiz 5 de 5" src="https://github.com/user-attachments/assets/3c059ab0-b751-40d0-b500-68f3f44db283" />
 
 
-**C3 · Revisar el siguiente nivel**
+**C3 · Revisar el siguiente nivel.  Se desbloquea ahora principiante despues de hacer el quiz de novato**
 
-![C3 Se desbloquea ahora principiante despues de hacer el quiz de novato]<img width="603" height="424" alt="Se desbloquea ahora principiante despues de hacer el quiz de novato" src="https://github.com/user-attachments/assets/17e1b9c3-901c-431a-b78a-c186159650cf" />
-
-
-**C4 · Intentar entrar a un nivel bloqueado por URL**
-
-![C4 Ingreso la url de Experto y no deja jugarlo]<img width="667" height="528" alt="Ingreso la url de Experto y no deja jugarlo ya que no lo desbloquie" src="https://github.com/user-attachments/assets/77074cfd-f541-413d-a8cd-7c325ccf3b2e" />
+<img width="603" height="424" alt="Se desbloquea ahora principiante despues de hacer el quiz de novato" src="https://github.com/user-attachments/assets/17e1b9c3-901c-431a-b78a-c186159650cf" />
 
 
+**C4 · Intentar entrar a un nivel bloqueado por URL y no deja entrar al nivel experto**
 
-**C5 · Fallar a propósito**
-
-![C5 fallo a proposito y sigue bloqueado el siguente nivel]<img width="678" height="511" alt="fallo a proposito y sigue bloqueado el siguente nivel" src="https://github.com/user-attachments/assets/457d7056-6b26-406a-8dba-364a59be0e95" />
+<img width="667" height="528" alt="Ingreso la url de Experto y no deja jugarlo ya que no lo desbloquie" src="https://github.com/user-attachments/assets/77074cfd-f541-413d-a8cd-7c325ccf3b2e" />
 
 
 
-**C6 · Repetir un nivel ya aprobado**
+**C5 · Fallar a propósito y sigue bloqueado el siguente nivel**
 
-![C6 repito el nivel a proposito para ver si me dan de nuevo la insignia]<img width="677" height="604" alt="repito el nivel a proposito para ver si me dan de nuevo la insignia" src="https://github.com/user-attachments/assets/6e34ab9f-c14d-49a6-a214-5aa07d40f5df" />
+<img width="678" height="511" alt="fallo a proposito y sigue bloqueado el siguente nivel" src="https://github.com/user-attachments/assets/457d7056-6b26-406a-8dba-364a59be0e95" />
+
+
+
+**C6 · Repetir un nivel ya aprobado (para ver si me dan de nuevo la insignia)**
+
+<img width="677" height="604" alt="repito el nivel a proposito para ver si me dan de nuevo la insignia" src="https://github.com/user-attachments/assets/6e34ab9f-c14d-49a6-a214-5aa07d40f5df" />
 
 
 
@@ -256,9 +257,9 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **Evidencias**
 
-**D1 · Ranking con 3 o más jugadores**
+**D1 · Ranking con 3 o más jugadores (vista de administrador**
 
-![D1 ranking listado de los mejores (vista administrador)<img width="679" height="575" alt="Ranking de 3 o más jugadores" src="https://github.com/user-attachments/assets/118ff884-2604-49b6-b984-252062db5628" />
+<img width="679" height="575" alt="Ranking de 3 o más jugadores" src="https://github.com/user-attachments/assets/118ff884-2604-49b6-b984-252062db5628" />
 
 
 
@@ -266,8 +267,9 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 ![D2 Realizo calificacion de nivel ya realizado]<img width="659" height="456" alt="Realizo calificacion de nivel ya realizado" src="https://github.com/user-attachments/assets/42f29c5e-042f-4c9e-9ed8-1546d450a6ce" />
 
+**D2 ·  Se guarda de forma correcta la opinion**
 
-![D2 Se guarda de forma correcta la opinion]<img width="625" height="104" alt="Se guarda de forma correcta la opinion" src="https://github.com/user-attachments/assets/67f1b6b4-e6f0-4e40-8fdc-f4b2ebf7d48c" />
+<img width="625" height="104" alt="Se guarda de forma correcta la opinion" src="https://github.com/user-attachments/assets/67f1b6b4-e6f0-4e40-8fdc-f4b2ebf7d48c" />
 
 
 
@@ -278,8 +280,9 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 ![D4 Admin editar eliminar]<img width="668" height="508" alt="Admin editar eliminar " src="https://github.com/user-attachments/assets/425dba9b-483d-40ef-85e1-61d85819158e" />
 
+**D4 · Ingresar avatar**
 
-![D4 Ingresar avatar]<img width="665" height="363" alt="Ingresar avatar" src="https://github.com/user-attachments/assets/05058471-1403-4fc7-87ef-6ebb79c3ff9b" />
+]<img width="665" height="363" alt="Ingresar avatar" src="https://github.com/user-attachments/assets/05058471-1403-4fc7-87ef-6ebb79c3ff9b" />
 
 
 **D5 · El jugador usa un avatar**
@@ -328,9 +331,9 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 
 
-**E5 · Alterar un carácter del token**
+**E5 · Alterar un carácter del token (ingreso un caracter que no existe)**
 
-![E5 Activo el qr pero ingreso un caracter que no existe]<img width="679" height="494" alt="Activo el qr pero ingreso un caracter que no existe y me muestra error en el qr ya que le agreuge una r " src="https://github.com/user-attachments/assets/d52b7a7c-ab12-49d9-b886-05ffcaaa5cc4" />
+<img width="679" height="494" alt="Activo el qr pero ingreso un caracter que no existe y me muestra error en el qr ya que le agreuge una r " src="https://github.com/user-attachments/assets/d52b7a7c-ab12-49d9-b886-05ffcaaa5cc4" />
 
 
 
@@ -346,12 +349,12 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **F1 · Reporte en pantalla y descarga del Excel**
 
-![F1 Descarga del excel]<img width="535" height="636" alt="Descarga del excel" src="https://github.com/user-attachments/assets/5e077b06-1224-4412-b6af-844bdb7ddc13" />
+<img width="535" height="636" alt="Descarga del excel" src="https://github.com/user-attachments/assets/5e077b06-1224-4412-b6af-844bdb7ddc13" />
 
 
-**F2 · Comparar el Excel con lo jugado**
+**F2 · Comparar el Excel con lo jugado es correcto**
 
-![F2 Y comparado con lo jugado es correcto])<img width="534" height="380" alt="Y comparado con lo jugado es correcto" src="https://github.com/user-attachments/assets/14cc68fc-8c6f-4326-b21a-48ae8794346f" />
+<img width="534" height="380" alt="Y comparado con lo jugado es correcto" src="https://github.com/user-attachments/assets/14cc68fc-8c6f-4326-b21a-48ae8794346f" />
 
 
 
@@ -366,9 +369,9 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **Evidencias**
 
-**G1 · Usuario con rol mínimo abre `/trivias/usuarios/`**
+**G1 · Intento ingresar a usuarios con privilegio minimo`/trivias/usuarios/`**
 
-![G1 Intento ingresar a usuarios con privilegio minimo]<img width="733" height="193" alt="Intento ingresar a usuarios con privilegio minimo aparece error" src="https://github.com/user-attachments/assets/7d750982-c3ac-4d64-8099-0f3a3837f3ec" />
+<img width="733" height="193" alt="Intento ingresar a usuarios con privilegio minimo aparece error" src="https://github.com/user-attachments/assets/7d750982-c3ac-4d64-8099-0f3a3837f3ec" />
 
 
 
@@ -377,7 +380,7 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **G3 · Intento de inyección SQL en el login**
 
-![G3 Intento de inyeccion sql]<img width="934" height="592" alt="Intento de inyeccion sql" src="https://github.com/user-attachments/assets/4cb0af0b-a579-4b45-b758-5d86a3672785" />
+<img width="934" height="592" alt="Intento de inyeccion sql" src="https://github.com/user-attachments/assets/4cb0af0b-a579-4b45-b758-5d86a3672785" />
 
 
 
