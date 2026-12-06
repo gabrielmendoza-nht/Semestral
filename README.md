@@ -88,7 +88,7 @@ Leyenda: ✅ evidencia completa · ⚠️ evidencia parcial (ver nota)
 | A6 | Repetir cédula o correo | "Ya existe una cuenta con esa cédula/correo" | ✅ | Probado desde el registro público (mismas reglas de validación) |
 | A7 | Nombre con números (`Remi123`) | "Tu nombre solo puede tener letras y espacios" | ✅ |  |
 | A8 | Editar un usuario | La cédula no se puede modificar | ✅ |  |
-| A9 | Entrar con usuario inactivo (`activo=0`) | No permite el acceso | ⬜ | Pendiente |
+| A9 | Entrar con usuario inactivo (`activo=0`) | No permite el acceso | ✅  |  |
 | A10 | Contraseña solo con números | "Mínimo 8 caracteres, con al menos una letra y un número" | ✅ |  |
 
 **Evidencias**
