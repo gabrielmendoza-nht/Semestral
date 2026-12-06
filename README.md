@@ -21,7 +21,7 @@
       <b>Estudiantes:</b><br/>
       Gabriel Mendoza<br/>
       Dylan Pitti<br/>
-      Vasti Niel<br/>
+      Vasti Legaspi<br/>
       Samuel Orocu<br/><br/>
       <b><br/>
       <b>Curso:</b> Desarrollo de Software <br/>
