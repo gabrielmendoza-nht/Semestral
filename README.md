@@ -284,7 +284,7 @@ Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453"
 
 **D5 · El jugador usa un avatar**
 
-![D5 Avatar guardado]<img width="683" height="338" alt="Avatar guardado" src="https://github.com/user-attachments/assets/4a8e48ea-cb09-4393-acb5-d4f52005d4f5" />
+<img width="683" height="338" alt="Avatar guardado" src="https://github.com/user-attachments/assets/4a8e48ea-cb09-4393-acb5-d4f52005d4f5" />
 
 
 
