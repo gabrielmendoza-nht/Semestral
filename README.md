@@ -1,3 +1,47 @@
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="150">
+      <img src="logo-utp.png" alt="Logo UTP" width="120"/>
+    </td>
+    <td align="center">
+      <h3>UNIVERSIDAD TECNOLÓGICA DE PANAMÁ</h3>
+      <b>Facultad de Ingeniería de Sistemas Computacionales</b><br/>
+      Campus Víctor Levis Sasso<br/><br/>
+      <h2>🎯 Sistema de Trivias</h2>
+      <i>Examen Final – Propuesta de Examen Final</i>
+    </td>
+    <td align="center" width="150">
+      <img src="logo-fisc.png" alt="Logo FISC" width="120"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <b>Estudiantes:</b><br/>
+      Gabriel Mendoza<br/>
+      Dylan Pitti<br/>
+      Vasti Niel<br/>
+      Samuel Orocu<br/><br/>
+      <b>Correo de contacto:</b> gabriel.mendoza5@utp.ac.pa<br/>
+      <b>Curso:</b> Desarrollo de Software VII<br/>
+      <b>Profesor(a):</b> (escribe aquí el nombre)<br/>
+      <b>Fecha:</b> (escribe aquí la fecha de entrega)
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="Logo de PHP" width="90"/>
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="Logo de MySQL" width="90"/>
+
+<br/><br/>
+
+</div>
+
+---
 # Sistema de Trivias
 
 Aplicación web de trivias desarrollada en **PHP 8.3** y **MySQL 8.4**, con patrón MVC, conexión Singleton mediante PDO y control de acceso por roles (administrador, operativo y jugador).
