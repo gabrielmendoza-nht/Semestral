@@ -13,7 +13,7 @@
       <i>Examen Final – Propuesta de Examen Final</i>
     </td>
     <td align="center" width="150">
-      <<img width="204" height="120" alt="fisc" src="https://github.com/user-attachments/assets/4fdcad33-027a-4884-914a-13fc80d8c4d1"/>
+      <<img width="120" height="120" alt="fisc" src="https://github.com/user-attachments/assets/4fdcad33-027a-4884-914a-13fc80d8c4d1"/>
     </td>
   </tr>
   <tr>
