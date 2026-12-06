@@ -55,18 +55,18 @@ Para que los **códigos QR** se puedan escanear, en la pantalla *Códigos QR* ca
 
 ## 4. Resumen de resultados
 
-| Bloque | Casos | ✅ Pasó | ⚠️ Parcial
-|---|---|---|---|---|
-| A. Autenticación y usuarios | 10 | 8 | 1 | 1 |
-| B. Contenido: temas, niveles, preguntas, premios | 6 | 3 | 3 | 0 |
-| C. Juego | 7 | 5 | 1 | 1 |
-| D. Ranking, calificación y avatares | 5 | 4 | 0 | 1 |
-| E. Códigos QR | 6 | 5 | 0 | 1 |
-| F. Reportes | 2 | 2 | 0 | 0 |
-| G. Seguridad y errores | 7 | 2 | 0 | 5 |
-| **Total** | **43** | **29** | **5** | **9** |
+| Bloque | Casos | ✅ Pasó | ⚠️ |
+|---|:---:|:---:|:---:|
+| A. Autenticación y usuarios | 10 | 8 | 1 |
+| B. Contenido: temas, niveles, preguntas, premios | 6 | 3 | 3 |
+| C. Juego | 7 | 5 | 1 |
+| D. Ranking, calificación y avatares | 5 | 4 | 0 |
+| E. Códigos QR | 6 | 5 | 0 |
+| F. Reportes | 2 | 2 | 0 |
+| G. Seguridad y errores | 7 | 2 | 0 |
+| **Total** | **43** | **29** | **5** |
 
-Leyenda: ✅ evidencia completa · ⚠️ evidencia parcial (ver nota) 
+**Leyenda:** ✅ evidencia completa · ⚠️ evidencia .
 
 ---
 
@@ -124,7 +124,9 @@ Leyenda: ✅ evidencia completa · ⚠️ evidencia parcial (ver nota)
 
 <img width="1286" height="534" alt="creacion de usario con cedula ya ingresada" src="https://github.com/user-attachments/assets/5d22e70a-2ee0-4863-bcfe-606bcfce4760" />
 
-Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453" alt="creacion de usuario repitiendo cedula que ya existe" src="https://github.com/user-attachments/assets/7c49e850-4f2a-4c4b-bc2d-d81ffd964e76" />
+**A6 ·  Creacion de usuario repitiendo cedula que ya existe**
+
+<img width="405" height="453" alt="creacion de usuario repitiendo cedula que ya existe" src="https://github.com/user-attachments/assets/7c49e850-4f2a-4c4b-bc2d-d81ffd964e76" />
 
 
 **A7 · Nombre con números no se permite(`Remi123`)**
