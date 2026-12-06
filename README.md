@@ -106,7 +106,8 @@ Leyenda: ✅ evidencia completa · ⚠️ evidencia parcial (ver nota)
 
 **A3 · Contraseña incorrecta**
 
-A3 contraseña incorrecta<img width="309" height="406" alt="contraseña incorrecta" src="https://github.com/user-attachments/assets/e121f2d6-a873-4577-a8b7-3c0110a51782" />
+##A3 contraseña incorrecta
+<img width="309" height="406" alt="contraseña incorrecta" src="https://github.com/user-attachments/assets/e121f2d6-a873-4577-a8b7-3c0110a51782" />
 
 
 
