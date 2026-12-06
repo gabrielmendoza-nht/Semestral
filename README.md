@@ -327,7 +327,7 @@ img width="478" height="535" alt="nombre de usuario no permitido" src="https://g
 
 **D4 · Ingresar avatar**
 
-]<img width="665" height="363" alt="Ingresar avatar" src="https://github.com/user-attachments/assets/05058471-1403-4fc7-87ef-6ebb79c3ff9b" />
+<img width="665" height="363" alt="Ingresar avatar" src="https://github.com/user-attachments/assets/05058471-1403-4fc7-87ef-6ebb79c3ff9b" />
 
 
 **D5 · El jugador usa un avatar**
