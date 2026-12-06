@@ -476,8 +476,8 @@ El menú del administrador termina con Calificaciones, Códigos QR y **Reportes*
 
 
 ## 8. Diagramas:
-##Diagrama de Clases:
+Diagrama de Clases:
 <img width="2505" height="1370" alt="clases_app (1)" src="https://github.com/user-attachments/assets/fb951a73-862a-4d29-bbd9-f7a2375d407a" />
 
-##Diagrama entidad relación:
+Diagrama entidad relación:
 <img width="2152" height="2089" alt="er_" src="https://github.com/user-attachments/assets/c1fc0fe0-5768-44ec-afe0-93fad45fc223" />
