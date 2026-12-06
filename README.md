@@ -95,14 +95,12 @@ Leyenda: ✅ evidencia completa · ⚠️ evidencia parcial (ver nota)
 
 **A1 · Login sin contraseña**
 
-![A1 intento de ingresar sin contraseña]
 <img width="474" height="385" alt="intento de ingresar sin contraseña" src="https://github.com/user-attachments/assets/3d1b4e93-1b5b-4d90-8fa0-225287a4b7c7" />
 
 
 
 **A2 · Correo con formato inválido**
 
-![A2 correo con formato no valido]
 <img width="303" height="348" alt="correo con formato no valido" src="https://github.com/user-attachments/assets/88627300-9a18-4413-83a2-d76044caa384" />
 
 
