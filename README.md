@@ -323,7 +323,7 @@ img width="478" height="535" alt="nombre de usuario no permitido" src="https://g
 
 **D4 · Subir, editar, activar/desactivar un avatar**
 
-![D4 Admin editar eliminar]<img width="668" height="508" alt="Admin editar eliminar " src="https://github.com/user-attachments/assets/425dba9b-483d-40ef-85e1-61d85819158e" />
+<img width="668" height="508" alt="Admin editar eliminar " src="https://github.com/user-attachments/assets/425dba9b-483d-40ef-85e1-61d85819158e" />
 
 **D4 · Ingresar avatar**
 
