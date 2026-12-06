@@ -121,6 +121,7 @@ Leyenda: ✅ evidencia completa · ⚠️ evidencia parcial (ver nota)
 
 **A6 · Repetir cédula o correo**
 ** · Creacion de usario con cedula ya ingresada**
+
 <img width="1286" height="534" alt="creacion de usario con cedula ya ingresada" src="https://github.com/user-attachments/assets/5d22e70a-2ee0-4863-bcfe-606bcfce4760" />
 
 Creacion de usuario repitiendo cedula que ya existe<img width="405" height="453" alt="creacion de usuario repitiendo cedula que ya existe" src="https://github.com/user-attachments/assets/7c49e850-4f2a-4c4b-bc2d-d81ffd964e76" />
